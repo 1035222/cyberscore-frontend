@@ -1,0 +1,101 @@
+:root {
+  --color-ink: #0f1117;
+  --color-ink-subtle: #161922;
+  --color-steel: #1b222c;
+  --color-steel-light: #232c3a;
+  --color-steel-lighter: #2a3546;
+  --color-paper: #f3eee2;
+  --color-paper-dim: #c8c3b6;
+  --color-mute: #8b93a5;
+  --color-brass: #c6a24d;
+  --color-brass-hover: #d9b662;
+  --color-brass-dim: #8c783a;
+  --color-brass-subtle: rgba(198, 162, 77, 0.12);
+  --color-brass-border: rgba(198, 162, 77, 0.25);
+  --color-safe: #5e9e74;
+  --color-safe-bg: rgba(94, 158, 116, 0.12);
+  --color-warn: #c98c46;
+  --color-warn-bg: rgba(201, 140, 70, 0.12);
+  --color-danger: #b2544a;
+  --color-danger-bg: rgba(178, 84, 74, 0.12);
+  --color-critical: #7a2530;
+  --color-critical-bg: rgba(122, 37, 48, 0.18);
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.4);
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: var(--color-brass); text-decoration: none; transition: color 0.15s ease; }
+a:hover { color: var(--color-brass-hover); text-decoration: none; }
+
+input, select, textarea, button { font-family: inherit; color: inherit; }
+
+input, select, textarea {
+  background: var(--color-ink);
+  border: 1px solid var(--color-brass-border);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.75rem;
+  font-size: 0.875rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--color-brass);
+  box-shadow: 0 0 0 3px var(--color-brass-subtle);
+}
+input::placeholder, textarea::placeholder { color: var(--color-mute); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+}
+
+:focus-visible { outline: 2px solid var(--color-brass); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+::selection {
+  background: rgba(198, 162, 77, 0.3);
+  color: var(--color-paper);
+}
+
+.noPrint { }

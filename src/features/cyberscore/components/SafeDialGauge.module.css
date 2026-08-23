@@ -1,0 +1,9 @@
+.dial { display: block; }
+.rim { fill: none; stroke: var(--color-brass-dim); stroke-width: 2; }
+.face { fill: var(--color-steel); stroke: rgba(198, 162, 77, 0.15); stroke-width: 1; }
+.tickMajor { stroke: var(--color-brass); stroke-width: 2; }
+.tickMinor { stroke: rgba(198, 162, 77, 0.35); stroke-width: 1; }
+.needle { stroke-width: 3; stroke-linecap: round; transition: stroke 0.3s ease; }
+.hub { stroke: var(--color-ink); stroke-width: 2; }
+.scoreText { font-family: var(--font-mono); font-size: 32px; font-weight: 600; }
+.scoreLabel { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em; fill: var(--color-mute); }

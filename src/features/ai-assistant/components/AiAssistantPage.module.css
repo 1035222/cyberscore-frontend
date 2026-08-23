@@ -1,0 +1,89 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-mute);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.description {
+  color: var(--color-mute);
+  font-size: 0.9rem;
+  max-width: 640px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius);
+  border: 1px solid var(--color-brass-border);
+  background: var(--color-steel);
+  color: var(--color-paper);
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: all 0.15s ease;
+  width: 100%;
+}
+.listItem:hover {
+  background: var(--color-steel-light);
+  border-color: var(--color-brass);
+}
+
+.listItemActive {
+  border-color: var(--color-brass);
+  background: var(--color-steel-light);
+  box-shadow: 0 0 0 1px var(--color-brass);
+}
+
+.explanationCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.explanationText {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  white-space: pre-line;
+  color: var(--color-paper-dim);
+}
+
+.loading {
+  color: var(--color-mute);
+}
+
+@media (max-width: 640px) {
+  .title { font-size: 1.5rem; }
+}

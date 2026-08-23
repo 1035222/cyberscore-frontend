@@ -1,0 +1,101 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-mute);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.scoreCard {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.scoreInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  flex: 1;
+  min-width: 200px;
+}
+
+.scoreDescription {
+  color: var(--color-mute);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.scoreLink {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.vulnCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-brass-subtle);
+}
+.vulnCard:last-child { border-bottom: none; }
+
+.vulnInfo { flex: 1; }
+
+.vulnTitle {
+  font-weight: 500;
+  margin-bottom: var(--space-1);
+}
+
+.vulnDescription {
+  font-size: 0.85rem;
+  color: var(--color-mute);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.vulnDate {
+  font-size: 0.75rem;
+  color: var(--color-mute);
+  font-family: var(--font-mono);
+  margin-top: var(--space-2);
+  display: block;
+}
+
+.seeAll {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .scoreCard { flex-direction: column; align-items: flex-start; }
+  .title { font-size: 1.5rem; }
+}

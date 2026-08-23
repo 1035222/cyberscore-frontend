@@ -1,0 +1,12 @@
+.card {
+  background: var(--color-steel);
+  border: 1px solid var(--color-brass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.cardInteractive { cursor: pointer; }
+.cardInteractive:hover {
+  border-color: var(--color-brass);
+  box-shadow: var(--shadow-md);
+}

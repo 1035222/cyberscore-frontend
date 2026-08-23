@@ -1,0 +1,35 @@
+﻿.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ring {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #6b7280;
+}

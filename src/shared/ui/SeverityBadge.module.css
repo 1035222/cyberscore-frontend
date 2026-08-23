@@ -1,0 +1,14 @@
+.badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  display: inline-block;
+}
+.low { background: rgba(94, 158, 116, 0.15); color: var(--color-safe); }
+.medium { background: rgba(201, 140, 70, 0.15); color: var(--color-warn); }
+.high { background: rgba(178, 84, 74, 0.15); color: var(--color-danger); }
+.critical { background: rgba(122, 37, 48, 0.25); color: #e08a90; }

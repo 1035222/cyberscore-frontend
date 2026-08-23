@@ -1,0 +1,96 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-mute);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.filters {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.vulnCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border-bottom: 1px solid var(--color-brass-subtle);
+  transition: background 0.15s ease;
+}
+.vulnCard:last-child { border-bottom: none; }
+
+.vulnInfo { flex: 1; }
+
+.vulnTitle {
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+  font-size: 0.95rem;
+}
+
+.vulnDescription {
+  font-size: 0.85rem;
+  color: var(--color-mute);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.vulnFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-3);
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.vulnDate {
+  font-size: 0.75rem;
+  color: var(--color-mute);
+  font-family: var(--font-mono);
+}
+
+.statusSelect {
+  padding: 0.35rem 0.5rem;
+  font-size: 0.8rem;
+  background: var(--color-ink);
+  border: 1px solid var(--color-brass-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-paper);
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+  padding: var(--space-8) var(--space-4);
+  color: var(--color-mute);
+}
+
+@media (max-width: 640px) {
+  .vulnFooter { flex-direction: column; align-items: flex-start; }
+  .title { font-size: 1.5rem; }
+}

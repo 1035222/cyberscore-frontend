@@ -1,0 +1,37 @@
+.wrap { display: flex; justify-content: center; align-items: center; }
+.globe { width: 100%; max-width: 420px; height: auto; }
+
+.rim { fill: rgba(198, 162, 77, 0.03); stroke: var(--color-brass-dim); stroke-width: 1.5; }
+
+.spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spin 34s linear infinite;
+}
+
+.meridian, .parallel { fill: none; stroke: rgba(198, 162, 77, 0.35); stroke-width: 1; }
+
+.threat { fill: var(--color-brass); }
+.threatPing {
+  fill: none;
+  stroke: var(--color-brass);
+  stroke-width: 1;
+  animation: ping 2.6s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ping {
+  0% { r: 3; opacity: 0.8; }
+  100% { r: 20; opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin { animation: none; }
+  .threatPing { animation: none; opacity: 0; }
+}

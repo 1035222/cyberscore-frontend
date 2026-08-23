@@ -1,0 +1,115 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-mute);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.progressSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--color-mute);
+}
+
+.progressCount {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--color-paper);
+}
+
+.progressBar {
+  height: 8px;
+  background: var(--color-steel-light);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease, background 0.3s ease;
+}
+
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.checkItem {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  cursor: pointer;
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-brass-border);
+  background: var(--color-steel);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.checkItem:hover {
+  border-color: var(--color-brass);
+  background: var(--color-steel-light);
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--color-brass);
+  cursor: pointer;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.checkContent { flex: 1; }
+
+.checkLabel {
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.checkLabelChecked {
+  text-decoration: line-through;
+  color: var(--color-mute);
+}
+
+.checkDescription {
+  font-size: 0.85rem;
+  color: var(--color-mute);
+  margin-top: var(--space-1);
+  line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+  .title { font-size: 1.5rem; }
+}
