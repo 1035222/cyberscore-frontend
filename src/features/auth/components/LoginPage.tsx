@@ -74,7 +74,9 @@ export function LoginPage() {
         </form>
 
         <p className={styles.demo}>
-          Demo: demo@cyberscore.pyme / demo1234
+          Demo: demo@cyberscore.pyme / demo1234<br />
+          Analista: analyst@cyberscore.pyme / analyst1234<br />
+          Viewer: viewer@cyberscore.pyme / viewer1234
         </p>
       </Card>
     </div>
